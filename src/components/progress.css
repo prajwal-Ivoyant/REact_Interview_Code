@@ -1,0 +1,8 @@
+.progress-outer {
+  border: 1px solid black;
+}
+
+.progress-inner {
+  height: 19;
+  background-color: aqua;
+}
